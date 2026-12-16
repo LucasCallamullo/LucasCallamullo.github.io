@@ -85,6 +85,20 @@ const widthClass = WIDTH_CLASSES[mainWidth];
     <!-- Slot para CSS o meta tags específicos de cada página -->
     <slot name="head" />
 
+    <!-- Google Analytics 4 -->
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-464212999V"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag('js', new Date());
+
+      document.addEventListener('astro:page-load', () => {
+        gtag('config', 'G-464212999V', {
+          page_path: window.location.pathname,
+        });
+      });
+    </script>
+
     <!-- Enables client-side SPA navigation between pages -->
     <ClientRouter fallback="swap"/>
   </head>
