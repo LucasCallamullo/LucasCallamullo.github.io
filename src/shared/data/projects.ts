@@ -30,11 +30,15 @@ const youtubeExt: ExternalLink = {
   altText: I18N.projects.links.youtube.altText,
 };
 
+const demoExt: ExternalLink = {  
+  href: '', newTab: true, icon: 'ri:live-fill',
+  i18n: I18N.projects.links.demo.label,
+  altText: I18N.projects.links.demo.altText, 
+};
+
 // ========================================================================
 //  +  INTERFACES
 // ========================================================================
-
-
 
 /** External link (repo, live demo, etc.). */
 export interface ExternalLink {
@@ -157,7 +161,7 @@ export const PROJECTS = {
   ecommerce_net: {
     title: I18N.projects.ecommerce_net.title,
     titleFull: I18N.projects.ecommerce_net.titleFull,
-    date: { start: '2026-08', end: null },
+    date: { start: '2026-07', end: null },
     isMain: true,
     tags: ['Monolith Modular', 'ONION', 'Full-Stack', 'Web App', 'In Progress', 'Solo'],
     coreTechs: [
@@ -173,6 +177,7 @@ export const PROJECTS = {
     ],
     links: [
       { ...githubExt, href: 'https://github.com/LucasCallamullo/ecommerce-engine' },
+      { ...demoExt, href: 'https://ecommerce-engine-peach.vercel.app' },
     ],
     timeline: {
       order: 18,
@@ -184,9 +189,13 @@ export const PROJECTS = {
       summary: I18N.projects.ecommerce_net.project.summary,
       description: I18N.projects.ecommerce_net.project.description,
     },
-    images: [{ ...imageDefault }],
+    images: [
+      { href: 'https://i.pinimg.com/736x/4c/38/39/4c383938318fb413da60541d11891c33.jpg', altText: 'Pre Payment Capture', isMobile: true },
+      { href: 'https://i.pinimg.com/736x/25/4e/c7/254ec733ce411d127396df0c2e28e5e7.jpg', altText: 'Products List Capture', isMobile: true },
+      { href: 'https://i.pinimg.com/736x/52/52/2b/52522b46301db01ee16732e7fc9e830e.jpg', altText: 'Product Detail Capture', isMobile: true },
+    ], 
     slug: 'ecommerce-engine',
-    sections: ['links', 'stack', 'gallery', 'history', 'c4', 'der', 'flow', 'next'],
+    sections: ['links', 'stack', 'gallery', 'history', 'c4', 'der', 'next'],
     milestone: I18N.projects.ecommerce_net.milestone
   },
 
@@ -194,7 +203,7 @@ export const PROJECTS = {
   fleet_optimizer: {
     title: I18N.projects.fleet_optimizer.title,
     titleFull: I18N.projects.fleet_optimizer.titleFull,
-    date: { start: '2026-03', end: '2026-07' },
+    date: { start: '2025-06', end: '2026-06' },
     isMain: true,
     tags: ['Microservices', 'Layered', 'Full-Stack', 'Web App', 'In Progress', 'Solo'],
     coreTechs: [
@@ -223,7 +232,7 @@ export const PROJECTS = {
     },
     images: [{ ...imageDefault }],
     slug: 'fleet-optimizer',
-    sections: ['links', 'stack', 'gallery', 'history', 'c4', 'der', 'flow', 'next'],
+    sections: ['links', 'stack', 'gallery', 'history', 'c4', 'der', 'next'],
     milestone: I18N.projects.fleet_optimizer.milestone
   },
 
@@ -261,12 +270,14 @@ export const PROJECTS = {
     },
     images: [ 
       // { ...imageDefault },
-      { href: '/public/projects/mara/MARA_1.jpeg', altText: '', isMobile: true },
-      { href: '/public/projects/mara/MARA_2.jpeg', altText: '', isMobile: true },
-      { href: '/public/projects/mara/MARA_3.jpeg', altText: '', isMobile: true },
+      { href: 'https://i.pinimg.com/736x/55/cd/df/55cddfa1648fc559138a332679e194da.jpg', altText: 'Shared Link Cap', isMobile: true },
+      { href: 'https://i.pinimg.com/736x/af/b5/86/afb586e8ec3dc6ec7069670d594a4f59.jpg', altText: 'New Record Cap', isMobile: true },
+      { href: 'https://i.pinimg.com/736x/14/0f/02/140f02461d0a0a3fc50c95a690e683ce.jpg', altText: 'Home Capture', isMobile: true },
+      { href: 'https://i.pinimg.com/736x/ad/ad/4c/adad4c0821bc999dc01808c4bb312df8.jpg', altText: 'Pre Chat Capture', isMobile: true },
+      { href: 'https://i.pinimg.com/736x/13/52/aa/1352aaabd42255f30d7e67ee729880e8.jpg', altText: 'Calculator Capture', isMobile: true },
     ],
     slug: 'react-native-compiler-apk',
-    sections: ['links', 'stack', 'gallery', 'history', 'c4', 'der', 'flow', 'next'],
+    sections: ['links', 'stack', 'gallery', 'history', 'c4', 'der', 'next'],
     milestone: I18N.projects.mara_sem.milestone
   },
 
@@ -312,7 +323,7 @@ export const PROJECTS = {
   portfolio: {
     title: I18N.projects.portfolio.title,
     titleFull: I18N.projects.portfolio.titleFull,
-    date: { start: '2026-01', end: '2026-02' },
+    date: { start: '2025-12', end: '2026-02' },
     isMain: false,
     tags: ['Front-end', 'Completed', 'Solo', 'Web App', 'Personal'],
     coreTechs: [
@@ -347,7 +358,7 @@ export const PROJECTS = {
   ecommerce_dj: {
     title: I18N.projects.ecommerce_dj.title,
     titleFull: I18N.projects.ecommerce_dj.titleFull,
-    date: { start: '2024-03', end: '2025-12' },
+    date: { start: '2024-06', end: '2025-12' },
     isMain: true,
     tags: ['Monolith Modular', 'Layered', 'Full-Stack', 'Completed', 'Web App', 'Solo', 'Personal'],
     coreTechs: [
@@ -374,9 +385,15 @@ export const PROJECTS = {
       summary: I18N.projects.ecommerce_dj.project.summary,
       description: I18N.projects.ecommerce_dj.project.description,
     },
-    images: [{ ...imageDefault }],
+    images: [
+      { href: 'https://i.pinimg.com/736x/df/f1/f8/dff1f8169f95aba5cc98df36bb03e282.jpg', altText: 'Project Capture Dashboard 2', isMobile: false },
+      { href: 'https://i.pinimg.com/736x/15/b6/ee/15b6ee2a7eaa9a62bcef358c71f9b438.jpg', altText: 'Project Capture Ecommerce', isMobile: false },
+      { href: 'https://i.pinimg.com/736x/74/19/67/741967d48eb95c459cc877dcf539d82a.jpg', altText: 'Project Capture Ecommerce 2', isMobile: false },
+      { href: 'https://i.pinimg.com/736x/c0/dc/d8/c0dcd87c393ac39956af3fda282f7daa.jpg', altText: 'Project Capture Dashboard', isMobile: false },
+      { href: 'https://i.pinimg.com/736x/d3/80/65/d3806574c717f21596bad6d4402a5587.jpg', altText: 'Project Capture Dashboard 3', isMobile: false },
+    ],
     slug: 'E-commerce-Public-Demo',
-    sections: ['links', 'stack', 'gallery', 'history', 'c4', 'der', 'flow', 'next'],
+    sections: ['links', 'stack', 'gallery', 'history', 'c4', 'der', 'next'],
     milestone: I18N.projects.ecommerce_dj.milestone
   },
 
@@ -384,7 +401,7 @@ export const PROJECTS = {
   backend_tp: {
     title: I18N.projects.backend_tp.title,
     titleFull: I18N.projects.backend_tp.titleFull,
-    date: { start: '2025-08', end: '2025-10' },
+    date: { start: '2025-07', end: '2025-10' },
     isMain: false,
     tags: ['Back-end', 'Microservices', 'Layered', 'API', 'University', 'Team', 'Completed'],
     coreTechs: [
@@ -411,7 +428,7 @@ export const PROJECTS = {
     },
     images: [{ ...imageDefault }],
     slug: 'java-microservices-backend',
-    sections: ['links', 'stack', 'gallery', 'history', 'c4', 'der', 'flow', 'next'],
+    sections: ['links', 'stack', 'gallery', 'history', 'c4', 'der', 'next'],
     milestone: I18N.projects.backend_tp.milestone
   },
 
@@ -446,7 +463,7 @@ export const PROJECTS = {
     },
     images: [{ ...imageDefault }],
     slug: 'Antojitos_Ecommerce',
-    sections: ['links', 'stack', 'gallery', 'history', 'c4', 'der', 'flow', 'next'],
+    sections: ['links', 'stack', 'gallery', 'history', 'c4', 'der', 'next'],
     milestone: I18N.projects.no_country.milestone
   },
 

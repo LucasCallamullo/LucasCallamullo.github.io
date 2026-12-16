@@ -200,7 +200,7 @@ main {
   min-height: calc(100vh - var(--height-header));
 }
 
-
+/*
 /* Firefox + Chrome 121+ (estándar) */
 html {
   scrollbar-width: thin;
