@@ -288,6 +288,10 @@
       "university": {
         "label": "My university",
         "altText": "National Technological University - FRC"
+      },
+      "demo": {
+        "label": "Demo deployed",
+        "altText": "View Demo deployed"
       }
     },
 

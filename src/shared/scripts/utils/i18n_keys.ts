@@ -303,6 +303,10 @@ export const I18N = {
         label: 'projects.links.university.label',
         altText: 'projects.links.university.altText',
       },
+      demo: {
+        label: 'projects.links.demo.label',
+        altText: 'projects.links.demo.altText',
+      },
     },
 
     ecommerce_net: {

@@ -282,6 +282,10 @@
       "university": {
         "label": "Mi universidad",
         "altText": "Universidad Tecnologica Nacional - FRC"
+      },
+      "demo": {
+        "label": "Demo desplegada",
+        "altText": "Ver Demo desplegada"
       }
     },
 
